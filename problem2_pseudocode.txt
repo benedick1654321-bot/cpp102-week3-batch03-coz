@@ -1,0 +1,7 @@
+
+Start
+Input the length numb1 is 3.
+Input the perimeter numb2 is 5.
+Process is that a logic design asks for numb1 of length and the numb2 of perimeter and computes the total of numb3 of seats.
+Display the result = numb1 * numb2.
+End

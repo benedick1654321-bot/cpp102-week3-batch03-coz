@@ -1,0 +1,7 @@
+Start
+Input the quiz numb1 is 25% and the scores is 10/10.
+Input the examination numb2 is 45% and the scores is 50/50.
+Input the project is numb3 is 30% and the scores is 70/70.
+Process is that a logic design asks for the quiz, examination, and project scores and computes the semester standing.
+Display the total semester standing = (scores + scores + scores) 3.
+End

@@ -1,0 +1,9 @@
+
+
+Algorithm:
+Step1: Start
+Step2: Input the rows numb1 is 3.
+Step3: Input the columns numb2 is 5.
+Step4: Process is that a logic design asks for numb1 of rows and the numb2 of columns and computes the total of numb3 of seats.
+Step5: Display the total numb3 of seats = numb1 * numb2.
+Step6: End

@@ -1,0 +1,10 @@
+Start
+Input the seat1 is 1.
+Input the seat2 is 2.
+Input the seat3 is 3.
+Process is that a logic design asks for a seat number, "Even" if the number is divisible by 2, or "Odd" otherwise.
+if seat1, seat2, seat3 / 2 then
+    seat = "Even"
+else
+    seat = "Odd"
+End

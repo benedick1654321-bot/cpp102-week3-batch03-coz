@@ -1,0 +1,9 @@
+
+
+Start
+Input the exam1 is 30.
+Input the exam2 is 25.
+Input the exam2 is 20.
+Process is that a logic design asks for 3 scores of exams and computes the total average of 3 exams.
+Display the total average of (exams = exam1 + exam2 + exam3) / 3.
+End

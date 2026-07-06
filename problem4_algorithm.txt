@@ -1,0 +1,8 @@
+Algorithm:
+Step1: Start
+Step2: Input the exam1 is 30.
+Step3: Input the exam2 is 25.
+Step4: Input the exam2 is 20.
+Step5: Process is that a logic design asks for 3 scores of exams and computes the total average of 3 exams.
+Step6: Display the total average of (exams = exam1 + exam2 + exam3) / 3.
+Step7: End

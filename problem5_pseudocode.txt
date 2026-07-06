@@ -1,0 +1,9 @@
+
+
+Start
+Input the item1 is Jacket and the price is 100.
+Input the item2 is Watch and the price is 200.
+Input the item3 is Glasses and the price is 80.
+Process is that a logic design asks for the price and quantity of each of the 3 items and computes the total cost of items.
+Display the total cost of items = item1 + item2 + item3.
+End

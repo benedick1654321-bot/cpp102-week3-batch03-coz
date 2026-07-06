@@ -1,0 +1,7 @@
+Start
+Input the fare numb1 is 200.
+Input the toll fee numb2 is 50.
+Input the fuel is numb3 is 1000.
+Process is that a logic design asks for the fare, toll fee, fuel and computes the total travel cost.
+Display the total cost of travel of a family = numb1 + numb2 + numb3.
+End

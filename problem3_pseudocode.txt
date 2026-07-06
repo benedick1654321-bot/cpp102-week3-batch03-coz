@@ -1,0 +1,8 @@
+
+
+Start
+Input the rate per kilometer numb1 is 13 peso.
+Input the distance numb2 is 1km.
+Process is that a logic design asks for numb1 of rate per kilometer and the numb2 of distance and computes the total fare.
+Display the total fare = numb1 * numb2.
+End

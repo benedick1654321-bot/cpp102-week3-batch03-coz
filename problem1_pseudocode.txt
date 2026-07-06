@@ -1,0 +1,12 @@
+
+
+Start
+Input the rows numb1 is always 3.
+Input the columns numb2 is always 5.
+if rows == 3 then
+    seats = rows * columns
+else
+    break
+End
+Process is that a logic design asks for numb1 of rows and the numb2 of columns and computes the total of numb3 of seats.
+Display the total numb3 of seats = numb1 * numb2.

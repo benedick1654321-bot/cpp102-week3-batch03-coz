@@ -1,0 +1,9 @@
+Algorithm:
+Step1: Start
+Step2: Input the senior1 age1 is 60 and the discount is 10%.
+Step3: Input the senior2 age2 is 65 and the discount is 10%.
+Step4: Input the senior3 age3 is 70 and the discount is 10%.
+Step5: Process is that a logic design asks for a customers age, if age is 60 and above then eligable for senior discount else not.
+Step6: Display the eligable age for discount = if senior >= 60  then discount = 10%.
+Step7: Display the non-eligable age for discount = if senior < 60 then discount = 0. 
+Step8: End

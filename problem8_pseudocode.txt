@@ -1,0 +1,10 @@
+Start
+Input the senior1 age1 is 60 and the discount is 10%.
+Input the senior2 age2 is 65 and the discount is 10%.
+Input the senior3 age3 is 70 and the discount is 10%.
+Process is that a logic design asks for a customers age, if age is 60 and above then eligable for senior discount else not.
+if senior1, senior2, senior3 >= 60 then
+    discount = 10%
+else 
+    discount = 0
+End
